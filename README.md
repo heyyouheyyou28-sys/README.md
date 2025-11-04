@@ -1,22 +1,44 @@
 # README.md
-Hi — I’m phantomx-rvsec. I’m training to be a Purple Team engineer: I combine offensive emulation with defensive detection to build reliable, explainable defenses that actually stop attackers.
-What I work on
-	•	Practical network & host forensics (pcap analysis, Wireshark, tcpdump)
-	•	Detection engineering: Sysmon/EVTX parsing, Elastic/Splunk queries, Sigma rules & Suricata tests
-	•	Automation tools in Python and Bash (log parsers, pcap extractors, detection prototypes)
-	•	ATT&CK-driven purple-team emulation (Atomic Red Team / Caldera) to validate telemetry and tune rules
+# 👾 PhantomX Purple Team Labs  
 
-Why I’m here
-I’m focused on learning deeply — not script-kiddie shortcuts. I capture, explain, reproduce, and then automate. I document every lab, publish reproducible pcap + scripts, and map findings to MITRE ATT&CK so results are auditable and actionable.
+> **Purple Team cybersecurity learner** — building tools in Python & Bash for detection, forensics, and ATT&CK-based emulation.  
+> Training with **TryHackMe Premium**, focusing on realistic offensive + defensive scenarios.
 
-What you’ll find in this repo
-	•	tools/ — small, well-documented Python & Bash utilities I use daily (parsers, extractors, helpers)
-	•	labs/ — step-by-step writeups with pcaps, captures, and screenshots (triage → detection → runbook)
-	•	playbooks/ — one-page runbooks and Sigma/Suricata examples I used to validate detections
+---
 
-Current goals
-	•	Ship an end-to-end network-forensics pipeline (pcap → parse → ingest → alert → playbook).
-	•	Get job-ready for junior SOC / entry detection role within 12 months by publishing reproducible projects and interview-ready stories.
+### 🧩 Focus Areas  
+- **Detection Engineering** — Log analysis, MITRE ATT&CK mapping, rule building  
+- **Offensive Simulation** — Python/Bash automation, emulating TTPs  
+- **Packet Forensics** — Wireshark, tcpdump, Scapy scripting  
+- **Defensive Research** — SOC investigation workflows, detection tuning  
 
-Want to collaborate?
-Open-source is how we learn. If you have a lab idea, a dataset, or improvements for a tool — open an issue or a PR. I’m always happy to pair up on purple-team exercises.
+---
+
+### ⚙️ Tools & Environment  
+| Tool | Use |
+|------|-----|
+| **Kali Linux / WSL2** | Main lab and scripting |
+| **VSCode** | Code + automation scripts |
+| **Wireshark / Zeek** | Packet analysis |
+| **ELK / LimaCharlie (soon)** | Detection pipeline |
+| **TryHackMe Premium** | Practical learning & CTF labs |
+
+---
+
+### 🧠 Current Projects  
+| Project | Description |
+|----------|-------------|
+| 🧩 `dns_list.py` | Extracts DNS queries from .pcap files using Scapy |
+| 🧪 `tcp_handshake_lab` | TCP three-way handshake analysis |
+| 🧰 `bash-log-monitor.sh` | Simple Bash script for log parsing and alerting (WIP) |
+
+---
+
+### 📂 Repo Structure  
+```bash
+📁 tools/          # Python & Bash tools
+📁 labs/           # TryHackMe & personal lab writeups
+📁 notes/          # Study notes and summaries
+📁 pcaps/          # Packet captures for analysis
+📁 screenshots/    # Lab screenshots or evidence
+📁 playbooks/      # Detection & emulation plans
